@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --gradient-1: linear-gradient(90deg, #e6f0ff 0%, #fbe9fb 100%);
+}
+
+body {
+  @apply font-poppins bg-beige text-gray-800;
+}
+
+.profile-ring {
+  box-shadow: 0 20px 40px rgba(99, 66, 255, 0.08);
+}
